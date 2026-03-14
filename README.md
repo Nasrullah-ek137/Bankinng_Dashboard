@@ -18,4 +18,5 @@ Connected and queried data using SQL for analysis and reporting.
 • Technologies Used:
 Power BI, Python, Pandas, NumPy, Matplotlib, Seaborn, SQL, DAX
 
+![image alt](https://github.com/Nasrullah-ek137/Bankinng_Dashboard/blob/f05483027905ea00121205499de3084545cdd879/allinonedash.PNG)
 
